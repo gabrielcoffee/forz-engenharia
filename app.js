@@ -222,6 +222,7 @@ function openWork(project, trigger) {
     + (delivered ? ' class="recorded" aria-current="step"' : '') + '>Entrega</li></ol>'
     + '<p class="dialog-source">Referência institucional de novembro de 2026.'
     + (delivered ? '' : ' Avanço físico e próximas etapas aguardam medição validada.') + '</p>'
+    + '<p><a class="text-link" href="/obras/' + project.id + '">Abrir página da obra</a></p>'
     + (delivered ? '' : '<a class="button button-light" href="#acompanhamento" data-demo-link>Ver painel demonstrativo</a>')
     + '</div>';
   if (gallery) renderGallery();

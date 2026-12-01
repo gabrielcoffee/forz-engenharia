@@ -112,28 +112,71 @@ const projects = [
     ]
   },
   {
-    id: "belvedere", name: "BELVEDERE I", city: "cuiaba", sector: "private", status: "done",
-    type: "Construção residencial", icon: "building",
-    scope: "Execução de residência no Belvedere I. A galeria apresenta a fachada, o hall de entrada, os ambientes internos, a área gourmet e a piscina com cascata.",
-    photos: [
-      { file: "belvedere-residencia-1", alt: "Fachada com jardim, escada de acesso e garagem coberta" },
-      { file: "belvedere-residencia-3", alt: "Hall de entrada com janela vertical e porta dupla" },
-      { file: "belvedere-residencia-6", alt: "Sala integrada ao hall de entrada" },
-      { file: "belvedere-residencia-4", alt: "Ambiente interno com iluminação embutida" },
-      { file: "belvedere-residencia-2", alt: "Vista geral da área gourmet com ilha e churrasqueira" },
-      { file: "belvedere-residencia-5", alt: "Detalhe da bancada e da churrasqueira" },
-      { file: "belvedere-residencia-7", alt: "Piscina com cascata e deck externo" },
-    ],
+    "id": "belvedere",
+    "name": "BELVEDERE I",
+    "city": "cuiaba",
+    "sector": "private",
+    "status": "done",
+    "type": "Construção residencial",
+    "icon": "building",
+    "scope": "Execução de residência no Belvedere I. A galeria apresenta a fachada, o hall de entrada, os ambientes internos, a área gourmet e a piscina com cascata.",
+    "photos": [
+      {
+        "file": "belvedere-residencia-1",
+        "alt": "Fachada com jardim, escada de acesso e garagem coberta"
+      },
+      {
+        "file": "belvedere-residencia-3",
+        "alt": "Hall de entrada com janela vertical e porta dupla"
+      },
+      {
+        "file": "belvedere-residencia-6",
+        "alt": "Sala integrada ao hall de entrada"
+      },
+      {
+        "file": "belvedere-residencia-4",
+        "alt": "Ambiente interno com iluminação embutida"
+      },
+      {
+        "file": "belvedere-residencia-2",
+        "alt": "Vista geral da área gourmet com ilha e churrasqueira"
+      },
+      {
+        "file": "belvedere-residencia-5",
+        "alt": "Detalhe da bancada e da churrasqueira"
+      },
+      {
+        "file": "belvedere-residencia-7",
+        "alt": "Piscina com cascata e deck externo"
+      }
+    ]
   },
   {
-    id: "slim-slaviero", name: "HOTEL SLIM SLAVIERO", city: "varzea", sector: "private", status: "active",
-    type: "Retrofit hoteleiro", icon: "retrofit",
-    scope: "Retrofit em andamento no Hotel Slim Slaviero, em Várzea Grande. As fotos registram a reforma dos quartos e corredores, das divisórias abertas aos ambientes com mobiliário e iluminação instalados.",
-    photos: [
-      {"file": "slim-slaviero-hq-66", "alt": "Quarto de casal com cabeceira em madeira e quadros florais"},
-      {"file": "slim-slaviero-hq-62", "alt": "Corredor dos quartos com iluminação junto ao piso"},
-      {"file": "slim-slaviero-hq-82", "alt": "Quarto com duas camas de solteiro e bancada junto à janela"},
-      {"file": "slim-slaviero-hq-92", "alt": "Vista das camas, do cabideiro e da bancada de trabalho"},
+    "id": "slim-slaviero",
+    "name": "HOTEL SLIM SLAVIERO",
+    "city": "varzea",
+    "sector": "private",
+    "status": "active",
+    "type": "Retrofit hoteleiro",
+    "icon": "retrofit",
+    "scope": "Retrofit em andamento no Hotel Slim Slaviero, em Várzea Grande. As fotos registram a reforma dos quartos e corredores, das divisórias abertas aos ambientes com mobiliário e iluminação instalados.",
+    "photos": [
+      {
+        "file": "slim-slaviero-hq-66",
+        "alt": "Quarto de casal com cabeceira em madeira e quadros florais"
+      },
+      {
+        "file": "slim-slaviero-hq-62",
+        "alt": "Corredor dos quartos com iluminação junto ao piso"
+      },
+      {
+        "file": "slim-slaviero-hq-82",
+        "alt": "Quarto com duas camas de solteiro e bancada junto à janela"
+      },
+      {
+        "file": "slim-slaviero-hq-92",
+        "alt": "Vista das camas, do cabideiro e da bancada de trabalho"
+      },
       {
         "file": "slim-slaviero-1",
         "alt": "Corredor do hotel com painéis amadeirados e iluminação junto ao piso"
@@ -170,102 +213,112 @@ const projects = [
         "file": "slim-slaviero-9",
         "alt": "Detalhe do armário e da iluminação no quarto mobiliado"
       }
+    ]
+  },
+  {
+    "id": "escola-leverger",
+    "name": "ESCOLA EM SANTO ANTÔNIO DE LEVERGER",
+    "city": "leverger",
+    "sector": "public",
+    "status": "active",
+    "type": "Edificação escolar",
+    "icon": "public",
+    "scope": "Construção de uma unidade escolar no município de Santo Antônio de Leverger."
+  },
+  {
+    "id": "florais-do-parque",
+    "name": "FLORAIS DO PARQUE",
+    "city": "cuiaba",
+    "sector": "private",
+    "status": "done",
+    "type": "Construção residencial",
+    "icon": "building",
+    "scope": "Construção de residência em Cuiabá. Os registros mostram o preparo do canteiro, a escavação das fundações e a fachada entregue.",
+    "photos": [
+      {
+        "file": "florais-parque-5",
+        "alt": "Fachada da residência no Florais do Parque com garagem e revestimento em pedra"
+      },
+      {
+        "file": "florais-parque-1",
+        "alt": "Vista frontal do terreno e dos materiais no canteiro"
+      },
+      {
+        "file": "florais-parque-2",
+        "alt": "Vista aérea lateral do canteiro"
+      },
+      {
+        "file": "florais-parque-3",
+        "alt": "Vista superior do terreno antes das escavações"
+      },
+      {
+        "file": "florais-parque-4",
+        "alt": "Marcação das fundações e escavação com miniescavadeira"
+      },
+      {
+        "file": "florais-parque-6",
+        "alt": "Fachada e acesso à garagem da residência entregue"
+      }
     ],
+    "videos": [
+      "florais-escavacao-1",
+      "florais-escavacao-2"
+    ]
   },
   {
-    id: "escola-leverger", name: "ESCOLA EM SANTO ANTÔNIO DE LEVERGER", city: "leverger", sector: "public", status: "active",
-    type: "Edificação escolar", icon: "public",
-    scope: "Construção de uma unidade escolar no município de Santo Antônio de Leverger.",
+    "id": "supremo-italia",
+    "name": "CONDOMÍNIO SUPREMO ITÁLIA",
+    "city": "cuiaba",
+    "sector": "private",
+    "status": "done",
+    "type": "Construção residencial",
+    "icon": "building",
+    "scope": "Residência entregue em Cuiabá. A galeria mostra a fachada de dia e à noite, o acesso à garagem e a área externa com piscina.",
+    "photos": [
+      {
+        "file": "supremo-italia-1",
+        "alt": "Fachada à noite com iluminação linear na garagem e no caminho de entrada"
+      },
+      {
+        "file": "supremo-italia-2",
+        "alt": "Vista frontal da fachada e dos degraus de acesso"
+      },
+      {
+        "file": "supremo-italia-3",
+        "alt": "Vista lateral da moldura preta e da garagem coberta"
+      },
+      {
+        "file": "supremo-italia-4",
+        "alt": "Vista da residência a partir da rua"
+      },
+      {
+        "file": "supremo-italia-5",
+        "alt": "Execução dos acabamentos no jardim e no acesso à casa"
+      },
+      {
+        "file": "supremo-italia-6",
+        "alt": "Pátio com piscina junto às portas de vidro"
+      },
+      {
+        "file": "supremo-italia-7",
+        "alt": "Vista da piscina com área rasa integrada"
+      },
+      {
+        "file": "florais-supremo-2",
+        "alt": "Fachada da residência entregue pela Forz no Supremo Itália"
+      }
+    ]
   },
-{
-  "id": "florais-do-parque",
-  "name": "FLORAIS DO PARQUE",
-  "city": "cuiaba",
-  "sector": "private",
-  "status": "done",
-  "type": "Construção residencial",
-  "icon": "building",
-  "scope": "Construção de residência em Cuiabá. Os registros mostram o preparo do canteiro, a escavação das fundações e a fachada entregue.",
-  "photos": [
-    {
-      "file": "florais-parque-5",
-      "alt": "Fachada da residência no Florais do Parque com garagem e revestimento em pedra"
-    },
-    {
-      "file": "florais-parque-1",
-      "alt": "Vista frontal do terreno e dos materiais no canteiro"
-    },
-    {
-      "file": "florais-parque-2",
-      "alt": "Vista aérea lateral do canteiro"
-    },
-    {
-      "file": "florais-parque-3",
-      "alt": "Vista superior do terreno antes das escavações"
-    },
-    {
-      "file": "florais-parque-4",
-      "alt": "Marcação das fundações e escavação com miniescavadeira"
-    },
-    {
-      "file": "florais-parque-6",
-      "alt": "Fachada e acesso à garagem da residência entregue"
-    }
-  ],
-  "videos": [
-    "florais-escavacao-1",
-    "florais-escavacao-2"
-  ]
-},
-{
-  "id": "supremo-italia",
-  "name": "CONDOMÍNIO SUPREMO ITÁLIA",
-  "city": "cuiaba",
-  "sector": "private",
-  "status": "done",
-  "type": "Construção residencial",
-  "icon": "building",
-  "scope": "Residência entregue em Cuiabá. A galeria mostra a fachada de dia e à noite, o acesso à garagem e a área externa com piscina.",
-  "photos": [
-    {
-      "file": "supremo-italia-1",
-      "alt": "Fachada à noite com iluminação linear na garagem e no caminho de entrada"
-    },
-    {
-      "file": "supremo-italia-2",
-      "alt": "Vista frontal da fachada e dos degraus de acesso"
-    },
-    {
-      "file": "supremo-italia-3",
-      "alt": "Vista lateral da moldura preta e da garagem coberta"
-    },
-    {
-      "file": "supremo-italia-4",
-      "alt": "Vista da residência a partir da rua"
-    },
-    {
-      "file": "supremo-italia-5",
-      "alt": "Execução dos acabamentos no jardim e no acesso à casa"
-    },
-    {
-      "file": "supremo-italia-6",
-      "alt": "Pátio com piscina junto às portas de vidro"
-    },
-    {
-      "file": "supremo-italia-7",
-      "alt": "Vista da piscina com área rasa integrada"
-    },
-    {
-      "file": "florais-supremo-2",
-      "alt": "Fachada da residência entregue pela Forz no Supremo Itália"
-    }
-  ]
-},
   {
-    id: "quadra-nova-mutum", name: "QUADRA POLIESPORTIVA DE NOVA MUTUM", city: "mutum", sector: "public", status: "active",
-    type: "Infraestrutura esportiva", icon: "sport",
-    scope: "Construção da quadra poliesportiva em Pontal do Marapé, Nova Mutum (MT). O registro dos primeiros 45 dias de obra mostra o preparo do terreno e a execução das fundações.",
-    photos: [
+    "id": "quadra-nova-mutum",
+    "name": "QUADRA POLIESPORTIVA DE NOVA MUTUM",
+    "city": "mutum",
+    "sector": "public",
+    "status": "active",
+    "type": "Infraestrutura esportiva",
+    "icon": "sport",
+    "scope": "Construção da quadra poliesportiva em Pontal do Marapé, Nova Mutum (MT). O registro dos primeiros 45 dias de obra mostra o preparo do terreno e a execução das fundações.",
+    "photos": [
       {
         "file": "quadra-mutum-1",
         "alt": "Máquina na área demarcada para a quadra"
@@ -287,15 +340,24 @@ const projects = [
         "alt": "Armaduras de aço na escavação das fundações"
       }
     ],
-    videos: ["quadra-mutum-video"],
-    videoTitle: "Vídeo da obra",
-    videoLabels: ["Acompanhamento da obra da quadra de Nova Mutum"],
+    "videos": [
+      "quadra-mutum-video"
+    ],
+    "videoTitle": "Vídeo da obra",
+    "videoLabels": [
+      "Acompanhamento da obra da quadra de Nova Mutum"
+    ]
   },
   {
-    id: "escola-santa-carmem", name: "ESCOLA MUNICIPAL DE SANTA CARMEM", city: "carmem", sector: "public", status: "active",
-    type: "Edificação escolar", icon: "public",
-    scope: "A construção da Escola Municipal de Santa Carmem começou em 4 de novembro de 2026. As fotos de 17 de novembro mostram a entrada do canteiro e o tapume metálico na Rua Carlos Gomes.",
-    photos: [
+    "id": "escola-santa-carmem",
+    "name": "ESCOLA MUNICIPAL DE SANTA CARMEM",
+    "city": "carmem",
+    "sector": "public",
+    "status": "active",
+    "type": "Edificação escolar",
+    "icon": "public",
+    "scope": "A construção da Escola Municipal de Santa Carmem começou em 4 de novembro de 2026. As fotos de 17 de novembro mostram a entrada do canteiro e o tapume metálico na Rua Carlos Gomes.",
+    "photos": [
       {
         "file": "escola-santa-carmem-canteiro",
         "alt": "Vista da entrada e do interior do canteiro da escola em 17 de novembro de 2026"
@@ -304,13 +366,18 @@ const projects = [
         "file": "escola-santa-carmem-tapume",
         "alt": "Tapume metálico ao longo da Rua Carlos Gomes em 17 de novembro de 2026"
       }
-    ],
+    ]
   },
   {
-    id: "creche-juina", name: "CRECHE DE EDUCAÇÃO INFANTIL EM JUÍNA", city: "juina", sector: "public", status: "active",
-    type: "Educação infantil", icon: "public",
-    scope: "Construção de uma creche em Juína.",
-  },
+    "id": "creche-juina",
+    "name": "CRECHE DE EDUCAÇÃO INFANTIL EM JUÍNA",
+    "city": "juina",
+    "sector": "public",
+    "status": "active",
+    "type": "Educação infantil",
+    "icon": "public",
+    "scope": "Construção de uma creche em Juína."
+  }
 ];
 
 const projectStatus = { active: "Em execução", done: "Entregue" };

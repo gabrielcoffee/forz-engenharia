@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://forzengenharia.com.br/sitemap.xml

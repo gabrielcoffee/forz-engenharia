@@ -1,0 +1,26 @@
+#estudio {background:#efeeea;color:#242627}
+#estudio h2 {margin:.45rem 0;font-size:clamp(2rem,4vw,3.4rem);line-height:1.1}
+#estudio p {max-width:72ch}
+.studio-layout {display:grid;grid-template-columns:minmax(220px,.44fr) minmax(0,1fr);gap:clamp(18px,4vw,52px);margin-top:2rem}
+.studio-controls,.studio-result {min-width:0}
+.studio-controls label {display:grid;gap:6px;font-weight:650;margin:.85rem 0 .25rem}
+.studio-controls input,.studio-controls select,.studio-result textarea {width:100%;max-width:100%;font:inherit;accent-color:#bb2034}
+.studio-controls select,.studio-controls input[type=file],.studio-result textarea {background:white;border:1px solid #bcbab5;border-radius:5px;padding:.65rem;color:#242627}
+.studio-controls input[type=range] {min-height:28px}
+#ref-tip,.studio-result small,.studio-controls small {color:#505354;font-size:.88rem}
+#ref-view {width:100%;height:auto;display:block;border:1px solid #d0cec6;border-radius:8px;background:#f7f6f2}
+.studio-actions {display:flex;gap:.65rem;flex-wrap:wrap}
+.studio-result details {margin:1rem 0;padding:.8rem 0;border-block:1px solid #c9c8c3}
+.studio-result summary {cursor:pointer;font-weight:650}
+.studio-result textarea {display:block;margin:.6rem 0}
+.studio-controls [hidden]{display:none}
+@media(max-width:750px){.studio-layout{grid-template-columns:1fr}.studio-controls{display:grid;grid-template-columns:1fr 1fr;gap:.4rem 1rem}.studio-controls>*{grid-column:1/-1}.studio-controls label:has(input[type=range]){grid-column:auto}}
+#estudio [hidden]{display:none!important}
+.sketch-switch,.sketch-bar,.sketch-footer{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.sketch-switch{margin:1.4rem 0}
+.sketch-switch button,.sketch-bar button{font:inherit;font-weight:600;color:#303437;background:#fff;border:1px solid #aaa9a5;padding:.55rem .9rem;border-radius:5px;cursor:pointer}
+.sketch-switch [aria-pressed=true],.sketch-bar [aria-pressed=true]{background:#303437;color:#fff;border-color:#303437}
+#sketch-editor{max-width:850px;margin:1rem 0;padding:clamp(.75rem,2vw,1.5rem);background:#fafaf8;border:1px solid #cecec7;border-radius:8px}
+#sketch-board{width:100%;height:auto;display:block;cursor:crosshair;border:1px solid #cfcec8;touch-action:none}
+#sketch-hint{margin:.75rem 0}.sketch-footer{justify-content:space-between;margin-top:.75rem}
+#sketch-editor button:disabled{opacity:.45;cursor:default}
